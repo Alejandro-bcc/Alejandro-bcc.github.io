@@ -13,261 +13,509 @@
 </head>
 
 <body>
+    <canvas class="bg-stars" id="bg-stars" aria-hidden="true"></canvas>
+
     <header class="header">
-        <button class="header__button menu-button">
-            <span class="menu-icon"></span>
-        </button>
-        <div class="header__right-container">
-            <span class="header__button header__button--github">
-                <a href="https://github.com/Alejandro-bcc" target="_blank" class="button__link">
-                    <i class="fab fa-github hover"></i>
-                </a>
-            </span>
-            <span class="header__button header__button--linkedin">
-                <a href="https://www.linkedin.com/in/alejandrodavidnava0808/" target="_blank" class="button__link">
-                    <i class="fab fa-linkedin hover"></i>
-                </a>
-            </span>
-            <div class="header__language">
-                <button class="header__button language-button">
-                    <span class="language-current">EN</span>
-                </button>
-                <nav class="language-menu">
-                    <ul class="language-menu__list">
-                        <li class="language-menu__item">
-                            <a href="./languages/es/index.html" class="language-menu__link">Spanish</a>
-                        </li>
-                        <li class="language-menu__item">
-                            <a href="./languages/pt/index.html" class="language-menu__link">Portuguese</a>
-                        </li>
-                    </ul>
-                </nav>
+        <div class="navbar-pill">
+            <nav class="navbar__nav" aria-label="Primary navigation">
+                <ul class="nav__list">
+                    <li><a href="#about-me" class="nav__link">About</a></li>
+                    <li><a href="#skills" class="nav__link">Skills</a></li>
+                    <li><a href="#professional-experience" class="nav__link">Experience</a></li>
+                    <li><a href="#projects" class="nav__link">Projects</a></li>
+                    <li><a href="#education" class="nav__link">Education</a></li>
+                    <li><a href="#contact" class="nav__link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="navbar__actions">
+                <div class="navbar__socials">
+                    <a href="https://github.com/Alejandro-bcc" target="_blank" rel="noopener noreferrer"
+                        class="navbar__social-link" aria-label="GitHub">
+                        <i class="fab fa-github" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/alejandrodavidnava0808/" target="_blank"
+                        rel="noopener noreferrer" class="navbar__social-link" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+                    </a>
+                </div>
+
+                <div class="navbar__controls">
+                    <div class="header__language">
+                        <button class="language-button" type="button" aria-expanded="false" aria-haspopup="true"
+                            aria-label="Change language">
+                            <i class="fas fa-globe" aria-hidden="true"></i>
+                            <span class="language-current">EN</span>
+                            <i class="fas fa-chevron-down language-chevron" aria-hidden="true"></i>
+                        </button>
+                        <nav class="language-menu" aria-label="Language selector">
+                            <ul class="language-menu__list">
+                                <li>
+                                    <span class="language-menu__link is-active" aria-current="page">
+                                        <span>English</span>
+                                        <i class="fas fa-check language-menu__check" aria-hidden="true"></i>
+                                    </span>
+                                </li>
+                                <li>
+                                    <a href="./es/index.html" class="language-menu__link">
+                                        <span>Español</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="./pt/index.html" class="language-menu__link">
+                                        <span>Português</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </nav>
+                    </div>
+
+                    <button class="menu-button" type="button" aria-expanded="false" aria-label="Toggle navigation menu">
+                        <span class="menu-icon"></span>
+                    </button>
+                </div>
             </div>
         </div>
-
-        <nav class="header__nav nav" aria-label="primary-navigation">
-            <ul class="nav__list">
-                <li class="nav__item hover">
-                    <a href="#home" class="nav__link">Home</a>
-                </li>
-                <li class="nav__item hover">
-                    <a href="#about-me" class="nav__link">About me</a>
-                </li>
-                <li class="nav__item hover">
-                    <a href="#skills" class="nav__link">Skills</a>
-                </li>
-                <li class="nav__item hover">
-                    <a href="#projects" class="nav__link">Projects</a>
-                </li>
-                <li class="nav__item hover">
-                    <a href="#education" class="nav__link">Education</a>
-                </li>
-                <li class="nav__item hover">
-                    <a href="#contact" class="nav__link">Contact</a>
-                </li>
-            </ul>
-        </nav>
     </header>
+
+    <div class="drawer-backdrop" aria-hidden="true"></div>
+    <nav class="mobile-drawer" aria-label="Mobile navigation">
+        <ul class="mobile-drawer__list">
+            <li><a href="#about-me" class="mobile-drawer__link">About</a></li>
+            <li><a href="#skills" class="mobile-drawer__link">Skills</a></li>
+            <li><a href="#professional-experience" class="mobile-drawer__link">Experience</a></li>
+            <li><a href="#projects" class="mobile-drawer__link">Projects</a></li>
+            <li><a href="#education" class="mobile-drawer__link">Education</a></li>
+            <li><a href="#contact" class="mobile-drawer__link">Contact</a></li>
+        </ul>
+    </nav>
 
     <main class="main">
         <section class="main__section main__section--home" id="home">
-            <h1 class="main__title home__title"><span class="nowrap">Hi, I'm Alejandro</span></h1>
-            <p class="home__subtitle"><span class="nowrap">A Software Developer</span></p>
+            <div class="hero__inner">
+                <div class="hero__status">
+                    <span class="hero__status-dot" aria-hidden="true"></span>
+                    <span>Full-Stack Intern @ Telemetrix &middot; CS @ UFPR</span>
+                </div>
+                <h1 class="main__title home__title">
+                    <span class="typewriter-text" data-typewriter="title">Hi, I'm Alejandro</span>
+                </h1>
+                <p class="home__subtitle">
+                    <span class="typewriter-text" data-typewriter="subtitle">Software Developer</span>
+                </p>
+            </div>
+            <a href="#about-me" class="hero__scroll" aria-label="Scroll to About me">
+                <i class="fas fa-chevron-down" aria-hidden="true"></i>
+            </a>
         </section>
 
         <section class="main__section main__section--about-me" id="about-me">
-            <h2 class="main__title about-me__title">About me</h1>
-                <div class="about-me__content">
-                    <p class="about-me__description">
-                        Originally from Venezuela and now based in Brazil, I'm
-                        currently in my 5th semester of Computer Science at <a href="https://ufpr.br/">UFPR</a>. I'm
-                        passionate about <strong>Software
-                            development</strong>, particularly in web and mobile ecosystems.
-                        <br><br>
-                        Beyond the code, I'm an avid reader of classic literature and a music enthusiast who appreciates
-                        all types of genres.
-                        <br><br>
-                        I'm currently looking for an internship where I can apply my skills to real-world challenges.
-                    </p>
+            <h2 class="main__title about-me__title" data-reveal>About me</h2>
+            <div class="about-me__content" data-reveal>
+                <p class="about-me__description">
+                    Originally from Venezuela and now based in Brazil, I'm
+                    currently in my 6th semester of Computer Science at <a href="https://ufpr.br/" target="_blank"
+                        rel="noopener noreferrer">UFPR</a>. I'm
+                    passionate about <strong>software engineering</strong>, system fundamentals, and building solid
+                    applications.
+                    <br><br>
+                    Beyond the code, I'm an avid reader of classic literature and a music enthusiast who appreciates
+                    all types of genres.
+                    <br><br>
+                    Currently, I work as a Full-Stack Development Intern at <a href="https://telemetrix.com.br/"
+                        target="_blank" rel="noopener noreferrer">Telemetrix</a>.
+                </p>
 
-                    <img src="./img/Profile.png" alt="Alejandro Nava" title="Picture of Alejandro Nava"
-                        class="about-me__img" width="300" height="400" loading="lazy">
-                </div>
+                <img src="./img/Profile.png" alt="Alejandro Nava" title="Picture of Alejandro Nava"
+                    class="about-me__img" width="300" height="400" loading="lazy">
+            </div>
         </section>
 
         <section class="main__section main__section--skills" id="skills">
-            <h2 class="main__title skills__title">Skills</h2>
-            <h3 class="skills__subtitle">Programming languages & Technologies</h3>
-            <div class="skills__technologies">
-                <article class="technology hover">
-                    <img class="technology__logo" src="./img/icons/technologies/c-original.svg"
-                        alt="C Programming Language icon" width="52" height="52" loading="lazy">
-                    <p class="technology__name">C Programming Language</p>
-                </article>
-                <article class="technology hover">
-                    <img class="technology__logo" src="./img/icons/technologies/java-original.svg" alt="Java icon"
-                        width="52" height="52" loading="lazy">
-                    <p class="technology__name">Java</p>
-                </article>
-                <article class="technology hover">
-                    <img class="technology__logo" src="./img/icons/technologies/python-original.svg" alt="Python icon"
-                        width="52" height="52" loading="lazy">
-                    <p class="technology__name">Python</p>
-                </article>
-                <article class="technology hover">
-                    <img class="technology__logo" src="./img/icons/technologies/bash-original.svg" alt="Bash icon"
-                        width="52" height="52" loading="lazy">
-                    <p class="technology__name">Bash</p>
-                </article>
-                <article class="technology hover">
-                    <img class="technology__logo" src="./img/icons/technologies/lua-original.svg" alt="Lua icon"
-                        width="52" height="52" loading="lazy">
-                    <p class="technology__name">Lua</p>
-                </article>
-                <article class="technology hover">
-                    <img class="technology__logo" src="./img/icons/technologies/html5-original.svg" alt="HTML icon"
-                        width="52" height="52" loading="lazy">
-                    <p class="technology__name">HTML</p>
-                </article>
-                <article class="technology hover">
-                    <img class="technology__logo" src="./img/icons/technologies/css3-original.svg" alt="CSS icon"
-                        width="52" height="52" loading="lazy">
-                    <p class="technology__name">CSS</p>
-                </article>
-                <article class="technology hover">
-                    <img class="technology__logo" src="./img/icons/technologies/javascript-original.svg" alt="JavaScript icon" width="52"
-                        height="52" loading="lazy">
-                    <p class="technology__name">JavaScript</p>
-                </article>
-                <article class="technology hover">
-                    <img class="technology__logo" src="./img/icons/technologies/git-original.svg" alt="Git icon"
-                        width="52" height="52" loading="lazy">
-                    <p class="technology__name">Git</p>
-                </article>
-                <article class="technology hover">
-                    <img class="technology__logo" src="./img/icons/technologies/github-original.svg" alt="GitHub icon"
-                        width="52" height="52" loading="lazy">
-                    <p class="technology__name">GitHub</p>
-                </article>
-                <article class="technology hover">
-                    <img class="technology__logo" src="./img/icons/technologies/linux-original.svg" alt="Linux icon"
-                        width="52" height="52" loading="lazy">
-                    <p class="technology__name">Linux</p>
-                </article>
-                <article class="technology hover">
-                    <img class="technology__logo" src="./img/icons/technologies/vscode-original.svg"
-                        alt="Visual studio code icon" width="52" height="52" loading="lazy">
-                    <p class="technology__name">VSCode</p>
-                </article>
-                <article class="technology hover">
-                    <img class="technology__logo" src="./img/icons/technologies/vim-original.svg" alt="vim editor icon"
-                        width="52" height="52" loading="lazy">
-                    <p class="technology__name">Vim</p>
-                </article>
+            <h2 class="main__title skills__title" data-reveal>Skills</h2>
+            <h3 class="skills__subtitle" data-reveal>Programming languages & Technologies</h3>
 
+            <div class="skills__accordion" data-reveal>
+                <div class="accordion__item active">
+                    <button class="accordion__header" type="button" aria-expanded="true">
+                        <span class="accordion__title-group">
+                            <span class="accordion__title">Front-end</span>
+                            <span class="accordion__count">3</span>
+                        </span>
+                        <i class="fas fa-chevron-down accordion__chevron" aria-hidden="true"></i>
+                    </button>
+                    <div class="accordion__content">
+                        <div class="accordion__body">
+                            <div class="skills__technologies">
+                                <article class="technology hover">
+                                    <img class="technology__logo"
+                                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"
+                                        alt="HTML icon" width="32" height="32" loading="lazy">
+                                    <p class="technology__name">HTML</p>
+                                </article>
+                                <article class="technology hover">
+                                    <img class="technology__logo"
+                                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"
+                                        alt="CSS icon" width="32" height="32" loading="lazy">
+                                    <p class="technology__name">CSS</p>
+                                </article>
+                                <article class="technology hover">
+                                    <img class="technology__logo"
+                                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
+                                        alt="JavaScript icon" width="32" height="32" loading="lazy">
+                                    <p class="technology__name">JavaScript</p>
+                                </article>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion__item">
+                    <button class="accordion__header" type="button" aria-expanded="false">
+                        <span class="accordion__title-group">
+                            <span class="accordion__title">Back-end</span>
+                            <span class="accordion__count">5</span>
+                        </span>
+                        <i class="fas fa-chevron-down accordion__chevron" aria-hidden="true"></i>
+                    </button>
+                    <div class="accordion__content">
+                        <div class="accordion__body">
+                            <div class="skills__technologies">
+                                <article class="technology hover">
+                                    <img class="technology__logo"
+                                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg"
+                                        alt="C icon" width="32" height="32" loading="lazy">
+                                    <p class="technology__name">C</p>
+                                </article>
+                                <article class="technology hover">
+                                    <img class="technology__logo"
+                                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg"
+                                        alt="C# icon" width="32" height="32" loading="lazy">
+                                    <p class="technology__name">C#</p>
+                                </article>
+                                <article class="technology hover">
+                                    <img class="technology__logo"
+                                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg"
+                                        alt="Java icon" width="32" height="32" loading="lazy">
+                                    <p class="technology__name">Java</p>
+                                </article>
+                                <article class="technology hover">
+                                    <img class="technology__logo"
+                                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
+                                        alt="Python icon" width="32" height="32" loading="lazy">
+                                    <p class="technology__name">Python</p>
+                                </article>
+                                <article class="technology hover">
+                                    <img class="technology__logo"
+                                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg"
+                                        alt="SQL Server icon" width="32" height="32" loading="lazy">
+                                    <p class="technology__name">SQL Server</p>
+                                </article>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion__item">
+                    <button class="accordion__header" type="button" aria-expanded="false">
+                        <span class="accordion__title-group">
+                            <span class="accordion__title">DevOps</span>
+                            <span class="accordion__count">8</span>
+                        </span>
+                        <i class="fas fa-chevron-down accordion__chevron" aria-hidden="true"></i>
+                    </button>
+                    <div class="accordion__content">
+                        <div class="accordion__body">
+                            <div class="skills__technologies">
+                                <article class="technology hover">
+                                    <img class="technology__logo"
+                                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuredevops/azuredevops-original.svg"
+                                        alt="Azure DevOps icon" width="32" height="32" loading="lazy">
+                                    <p class="technology__name">Azure DevOps</p>
+                                </article>
+                                <article class="technology hover">
+                                    <img class="technology__logo"
+                                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg"
+                                        alt="Linux icon" width="32" height="32" loading="lazy">
+                                    <p class="technology__name">Linux</p>
+                                </article>
+                                <article class="technology hover">
+                                    <img class="technology__logo"
+                                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg"
+                                        alt="Bash icon" width="32" height="32" loading="lazy">
+                                    <p class="technology__name">Bash</p>
+                                </article>
+                                <article class="technology hover">
+                                    <img class="technology__logo"
+                                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"
+                                        alt="Git icon" width="32" height="32" loading="lazy">
+                                    <p class="technology__name">Git</p>
+                                </article>
+                                <article class="technology hover">
+                                    <img class="technology__logo"
+                                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"
+                                        alt="GitHub icon" width="32" height="32" loading="lazy">
+                                    <p class="technology__name">GitHub</p>
+                                </article>
+                                <article class="technology hover">
+                                    <img class="technology__logo"
+                                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/visualstudio/visualstudio-original.svg"
+                                        alt="Visual Studio icon" width="32" height="32" loading="lazy">
+                                    <p class="technology__name">Visual Studio</p>
+                                </article>
+                                <article class="technology hover">
+                                    <img class="technology__logo"
+                                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg"
+                                        alt="VS Code icon" width="32" height="32" loading="lazy">
+                                    <p class="technology__name">VS Code</p>
+                                </article>
+                                <article class="technology hover">
+                                    <img class="technology__logo"
+                                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/neovim/neovim-original.svg"
+                                        alt="Neovim icon" width="32" height="32" loading="lazy">
+                                    <p class="technology__name">Neovim</p>
+                                </article>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion__item">
+                    <button class="accordion__header" type="button" aria-expanded="false">
+                        <span class="accordion__title-group">
+                            <span class="accordion__title">AI Agents</span>
+                            <span class="accordion__count">2</span>
+                        </span>
+                        <i class="fas fa-chevron-down accordion__chevron" aria-hidden="true"></i>
+                    </button>
+                    <div class="accordion__content">
+                        <div class="accordion__body">
+                            <div class="skills__technologies">
+                                <article class="technology hover">
+                                    <img class="technology__logo"
+                                        src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/codex-color.svg"
+                                        alt="Codex icon" width="32" height="32" loading="lazy">
+                                    <p class="technology__name">Codex</p>
+                                </article>
+                                <article class="technology hover">
+                                    <img class="technology__logo"
+                                        src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/antigravity-color.svg"
+                                        alt="Antigravity icon" width="32" height="32" loading="lazy">
+                                    <p class="technology__name">Antigravity</p>
+                                </article>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <article class="card card--languages">
-                <div class="card__header">
-                    <h4 class="card__title">Languages</h4>
-                </div>
-                <div class="card__description">
-                    <ul class="card__list">
-                        <li class="card__item">English &#8212; C1</li>
-                        <li class="card__item">Portuguese &#8212; C2</li>
-                        <li class="card__item">Spanish &#8212; Native</li>
-                    </ul>
-                </div>
-            </article>
 
+            <div class="skills__languages" data-reveal>
+                <h3 class="skills__subtitle">Languages</h3>
+                <ul class="languages__list">
+                    <li class="language-item">
+                        <div class="language-item__header">
+                            <span class="language-item__name">Spanish</span>
+                            <span class="language-item__level">Native</span>
+                        </div>
+                        <div class="language-item__track" aria-hidden="true">
+                            <span class="language-item__fill" style="--level: 100%"></span>
+                        </div>
+                    </li>
+                    <li class="language-item">
+                        <div class="language-item__header">
+                            <span class="language-item__name">Portuguese</span>
+                            <span class="language-item__level">C2</span>
+                        </div>
+                        <div class="language-item__track" aria-hidden="true">
+                            <span class="language-item__fill" style="--level: 94%"></span>
+                        </div>
+                    </li>
+                    <li class="language-item">
+                        <div class="language-item__header">
+                            <span class="language-item__name">English</span>
+                            <span class="language-item__level">C1</span>
+                        </div>
+                        <div class="language-item__track" aria-hidden="true">
+                            <span class="language-item__fill" style="--level: 82%"></span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="main__section main__section--professional" id="professional-experience">
+            <h2 class="main__title" data-reveal>Professional Experience</h2>
+            <a href="https://telemetrix.com.br/" target="_blank" rel="noopener noreferrer"
+                class="card card--experience card--clickable" data-reveal>
+                <div class="card__header">
+                    <img class="card__logo card__logo--badge" src="./img/logos/telemetrix_logo.png"
+                        alt="Logo of Telemetrix Sistemas Inteligentes" width="209" height="30" loading="lazy">
+                    <div class="card__header-info">
+                        <h4 class="card__title">Telemetrix Sistemas Inteligentes</h4>
+                        <p class="card__role">Full-Stack Development Intern &middot; Curitiba, PR</p>
+                    </div>
+                </div>
+                <p class="card__duration duration">
+                    <time class="duration__start" datetime="2026-06">Jun 2026</time>
+                    &#8212;
+                    <time class="duration__end">Present</time>
+                </p>
+                <p class="card__description">
+                    I work on developing and evolving full-stack web applications using C#, ASP.NET, and JavaScript.
+                    Day to day, I implement new features, refactor interfaces with a focus on usability and performance,
+                    and maintain back-end business rules integrated with query and data management in MySQL Server.
+                </p>
+            </a>
         </section>
 
         <section class="main__section main__section--projects" id="projects">
-            <h2 class="main__title projects__title">Projects & Experience</h2>
-            <article class="card card--experience">
-                <div class="card__header">
-                    <img class="card__logo" src="./img/logos/PET_Logo.png" alt="Logo of PET Computação UFPR" width="105"
-                        height="105" loading="lazy">
-                    <h4 class="card__title">PET Computação UFPR</h4>
-                </div>
-                <p class="card__duration duration">
-                    <time class="duration__start" datetime="2024">2024</time>
-                    &#8212;
-                    <time class="duration__end" datetime="">Present</time>
-                </p>
-                <p class="card__description">
-                    I actively engage in Teaching, Research, and Extension activities to foster academic and community
-                    growth. My contributions include serving as a Python instructor to promote digital inclusion for
-                    immigrants in Brazil and leading the REACT project team to create Open Educational Resources. I was
-                    also involved in the
-                    organization
-                    and logistics for major academic events, honing my skills in leadership and agile project
-                    management.
-                </p>
-                <div class="card__footer">
-                    <a href="https://petcomp.ufpr.br/" target="_blank" class="card__link card__link--footer">
-                        More info
-                    </a>
-                </div>
-            </article>
+            <h2 class="main__title projects__title" data-reveal>Projects</h2>
+            <div class="projects__grid" data-reveal>
+                <!-- TODO: Replace href with the specific EMS GitHub repository URL and replace placeholder with project screenshot -->
+                <a href="https://github.com/Alejandro-bcc" target="_blank" rel="noopener noreferrer"
+                    class="card card--project card--clickable">
+                    <div class="project-card__media">
+                        <div class="project-card__placeholder">
+                            <i class="fas fa-users-cog" aria-hidden="true"></i>
+                            <span>Preview coming soon</span>
+                        </div>
+                    </div>
+                    <div class="project-card__body">
+                        <h4 class="project-card__title">EMS - Employee Management System</h4>
+                        <p class="project-card__description">
+                            Application built in Java for managing employee records, roles, and organizational
+                            workflows.
+                        </p>
+                        <ul class="project-card__tags" aria-label="Project technologies">
+                            <li class="project-card__tag">Java</li>
+                            <li class="project-card__tag">OOP</li>
+                            <li class="project-card__tag">Backend</li>
+                        </ul>
+                    </div>
+                </a>
 
+                <!-- TODO: Replace href with the specific Soviet Gun GitHub repository URL and replace placeholder with project screenshot -->
+                <a href="https://github.com/Alejandro-bcc" target="_blank" rel="noopener noreferrer"
+                    class="card card--project card--clickable">
+                    <div class="project-card__media">
+                        <div class="project-card__placeholder">
+                            <i class="fas fa-gamepad" aria-hidden="true"></i>
+                            <span>Preview coming soon</span>
+                        </div>
+                    </div>
+                    <div class="project-card__body">
+                        <h4 class="project-card__title">Soviet Gun</h4>
+                        <p class="project-card__description">
+                            2D action game developed in C with the Allegro library, featuring custom game loop, physics,
+                            and sprite rendering.
+                        </p>
+                        <ul class="project-card__tags" aria-label="Project technologies">
+                            <li class="project-card__tag">C</li>
+                            <li class="project-card__tag">Allegro</li>
+                            <li class="project-card__tag">2D Game</li>
+                        </ul>
+                    </div>
+                </a>
+            </div>
+            <p class="projects__more" data-reveal>More coming soon...</p>
         </section>
 
         <section class="main__section main__section--education" id="education">
-            <h2 class="main__title education__title">Education</h2>
-            <article class="card card--education">
+            <h2 class="main__title education__title" data-reveal>Education</h2>
+            <a href="https://web.inf.ufpr.br/bcc/" target="_blank" rel="noopener noreferrer"
+                class="card card--education card--clickable" data-reveal>
                 <div class="card__header">
                     <img class="card__logo" src="./img/logos/Ufpr_logo.png" alt="Logo of UFPR" width="105" height="60"
                         loading="lazy">
-                    <h4 class="card__title">Bachelor's Degree in Computer Science</h4>
+                    <div class="card__header-info">
+                        <h4 class="card__title">Bachelor's Degree in Computer Science</h4>
+                        <p class="card__role">Universidade Federal do Paraná &middot; Curitiba, PR</p>
+                    </div>
                 </div>
                 <p class="card__duration duration">
-                    <time class="duration__start" datetime="2024">2024</time>
+                    <time class="duration__start" datetime="2024-03">Mar 2024</time>
                     &#8212;
-                    <time class="duration__end" datetime="2028">2028</time>
+                    <time class="duration__end" datetime="2028-06">Jun 2028</time>
                 </p>
                 <p class="card__description">
-                    Currently in my 5th semester, I am building a rigorous foundation in algorithms, data structures and
-                    software
-                    engineering. I am deeply committed to applying these core concepts to solve
+                    Currently in my 6th semester, I am building a rigorous foundation in algorithms, data structures and
+                    software engineering. I am deeply committed to applying these core concepts to solve
                     complex computational problems. My academic focus is directed toward mastering software development
                     architectures to build scalable technical solutions.
                 </p>
-                <div class="card__footer">
-                    <a href="https://web.inf.ufpr.br/bcc/" target="_blank" class="card__link card__link--footer">More
-                        info</a>
+            </a>
+        </section>
+
+        <section class="main__section main__section--academic" id="academic-experience">
+            <h2 class="main__title" data-reveal>Academic Experience</h2>
+            <a href="https://petcomp.ufpr.br/" target="_blank" rel="noopener noreferrer"
+                class="card card--experience card--clickable" data-reveal>
+                <div class="card__header">
+                    <img class="card__logo" src="./img/logos/PET_Logo.png" alt="Logo of PET Computação UFPR" width="105"
+                        height="105" loading="lazy">
+                    <div class="card__header-info">
+                        <h4 class="card__title">PET Computação UFPR</h4>
+                        <p class="card__role">Universidade Federal do Paraná &middot; Curitiba, PR</p>
+                    </div>
                 </div>
-            </article>
+                <p class="card__duration duration">
+                    <time class="duration__start" datetime="2024-07">Jul 2024</time>
+                    &#8212;
+                    <time class="duration__end" datetime="2026-07">Jul 2026</time>
+                </p>
+                <p class="card__description">
+                    I actively engaged in Teaching, Research, and Extension activities to foster academic and community
+                    growth. My contributions included serving as a Python instructor to promote digital inclusion for
+                    immigrants in Brazil and leading the REACT project team to create Open Educational Resources. I was
+                    also involved in the organization and logistics for major academic events, honing my skills in
+                    leadership and agile project management.
+                </p>
+            </a>
         </section>
 
         <section class="main__section main__section--contact" id="contact">
-            <h2 class="main__title contact__title">Contact</h2>
-            <article class="card card--contact">
-                <div class="card__header">
-                    <h4 class="card__title">Email</h4>
-                </div>
-                <p class="card__description">
-                    <a href="mailto:alejandronava0808@gmail.com" class="card__link">alejandronava0808@gmail.com</a>
+            <h2 class="main__title contact__title" data-reveal>Contact</h2>
+            <div class="contact__intro" data-reveal>
+                <p class="contact__text">
+                    Feel free to reach out through any of the channels below or download my resume.
                 </p>
-            </article>
-            <article class="card card--contact">
-                <div class="card__header">
-                    <h4 class="card__title">LikedIn</h4>
-                </div>
-                <p class="card__description">
-                    <a href="https://www.linkedin.com/in/alejandrodavidnava0808/" target="_blank"
-                        class="card__link">alejandrodavidnava0808</a>
-                </p>
-            </article>
-            <article class="card card--contact">
-                <div class="card__header">
-                    <h4 class="card__title">GitHub</h4>
-                </div>
-                <p class="card__description">
-                    <a href="https://github.com/Alejandro-bcc" target="_blank" class="card__link">Alejandro-bcc</a>
-                </p>
-            </article>
+                <!-- TODO: Place your English CV PDF at assets/CV-Alejandro-Nava-EN.pdf -->
+                <a href="./assets/CV-Alejandro-Nava-EN.pdf" download class="cv-button">
+                    <i class="fas fa-download" aria-hidden="true"></i>
+                    <span>Download CV</span>
+                </a>
+            </div>
+            <div class="contact__grid" data-reveal>
+                <a href="mailto:alejandronava0808@gmail.com" class="card card--contact card--clickable">
+                    <div class="contact-card__top">
+                        <span class="contact-card__icon" aria-hidden="true"><i class="fas fa-envelope"></i></span>
+                        <i class="fas fa-arrow-right contact-card__arrow" aria-hidden="true"></i>
+                    </div>
+                    <h4 class="contact-card__title">Email</h4>
+                    <p class="contact-card__value">alejandronava0808@gmail.com</p>
+                </a>
+                <a href="https://www.linkedin.com/in/alejandrodavidnava0808/" target="_blank" rel="noopener noreferrer"
+                    class="card card--contact card--clickable">
+                    <div class="contact-card__top">
+                        <span class="contact-card__icon" aria-hidden="true"><i class="fab fa-linkedin-in"></i></span>
+                        <i class="fas fa-arrow-right contact-card__arrow" aria-hidden="true"></i>
+                    </div>
+                    <h4 class="contact-card__title">LinkedIn</h4>
+                    <p class="contact-card__value">alejandrodavidnava0808</p>
+                </a>
+                <a href="https://github.com/Alejandro-bcc" target="_blank" rel="noopener noreferrer"
+                    class="card card--contact card--clickable">
+                    <div class="contact-card__top">
+                        <span class="contact-card__icon" aria-hidden="true"><i class="fab fa-github"></i></span>
+                        <i class="fas fa-arrow-right contact-card__arrow" aria-hidden="true"></i>
+                    </div>
+                    <h4 class="contact-card__title">GitHub</h4>
+                    <p class="contact-card__value">Alejandro-bcc</p>
+                </a>
+            </div>
         </section>
     </main>
+
     <footer class="footer">
         <p>Copyright &copy; 2026 Alejandro Nava</p>
     </footer>

@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Alejandro Nava">
+    <meta name="description"
+        content="Sitio web del portafolio personal de Alejandro Nava. Contiene información sobre él y su trayectoria profesional.">
+    <title>Alejandro Nava</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <canvas class="bg-stars" id="bg-stars" aria-hidden="true"></canvas>
+
+    <header class="header">
+        <div class="navbar-pill">
+            <nav class="navbar__nav" aria-label="Navegación principal">
+                <ul class="nav__list">
+                    <li><a href="#about-me" class="nav__link">Sobre mí</a></li>
+                    <li><a href="#skills" class="nav__link">Habilidades</a></li>
+                    <li><a href="#professional-experience" class="nav__link">Experiencia</a></li>
+                    <li><a href="#projects" class="nav__link">Proyectos</a></li>
+                    <li><a href="#education" class="nav__link">Educación</a></li>
+                    <li><a href="#contact" class="nav__link">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <div class="navbar__actions">
+                <div class="navbar__socials">
+                    <a href="https://github.com/Alejandro-bcc" target="_blank" rel="noopener noreferrer"
+                        class="navbar__social-link" aria-label="GitHub">
+                        <i class="fab fa-github" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/alejandrodavidnava0808/" target="_blank"
+                        rel="noopener noreferrer" class="navbar__social-link" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+                    </a>
+                </div>
+
+                <div class="navbar__controls">
+                    <div class="header__language">
+                        <button class="language-button" type="button" aria-expanded="false" aria-haspopup="true"
+                            aria-label="Cambiar idioma">
+                            <i class="fas fa-globe" aria-hidden="true"></i>
+                            <span class="language-current">ES</span>
+                            <i class="fas fa-chevron-down language-chevron" aria-hidden="true"></i>
+                        </button>
+                        <nav class="language-menu" aria-label="Selector de idioma">
+                            <ul class="language-menu__list">
+                                <li>
+                                    <a href="../index.html" class="language-menu__link">
+                                        <span>English</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <span class="language-menu__link is-active" aria-current="page">
+                                        <span>Español</span>
+                                        <i class="fas fa-check language-menu__check" aria-hidden="true"></i>
+                                    </span>
+                                </li>
+                                <li>
+                                    <a href="../pt/index.html" class="language-menu__link">
+                                        <span>Português</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </nav>
+                    </div>
+
+                    <button class="menu-button" type="button" aria-expanded="false"
+                        aria-label="Abrir menú de navegación">
+                        <span class="menu-icon"></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="drawer-backdrop" aria-hidden="true"></div>
+    <nav class="mobile-drawer" aria-label="Navegación móvil">
+        <ul class="mobile-drawer__list">
+            <li><a href="#about-me" class="mobile-drawer__link">Sobre mí</a></li>
+            <li><a href="#skills" class="mobile-drawer__link">Habilidades</a></li>
+            <li><a href="#professional-experience" class="mobile-drawer__link">Experiencia</a></li>
+            <li><a href="#projects" class="mobile-drawer__link">Proyectos</a></li>
+            <li><a href="#education" class="mobile-drawer__link">Educación</a></li>
+            <li><a href="#contact" class="mobile-drawer__link">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main class="main">
+        <section class="main__section main__section--home" id="home">
+            <div class="hero__inner">
+                <div class="hero__status">
+                    <span class="hero__status-dot" aria-hidden="true"></span>
+                    <span>Pasante Full-Stack @ Telemetrix &middot; CC @ UFPR</span>
+                </div>
+                <h1 class="main__title home__title">
+                    <span class="typewriter-text" data-typewriter="title">Hola, soy Alejandro</span>
+                </h1>
+                <p class="home__subtitle">
+                    <span class="typewriter-text" data-typewriter="subtitle">Desarrollador de Software</span>
+                </p>
+            </div>
+            <a href="#about-me" class="hero__scroll" aria-label="Ir a Sobre mí">
+                <i class="fas fa-chevron-down" aria-hidden="true"></i>
+            </a>
+        </section>
+
+        <section class="main__section main__section--about-me" id="about-me">
+            <h2 class="main__title about-me__title" data-reveal>Sobre mí</h2>
+            <div class="about-me__content" data-reveal>
+                <p class="about-me__description">
+                    Originario de Venezuela y ahora radicado en Brasil, actualmente curso mi 6º semestre de Ciencias
+                    de la Computación en la <a href="https://ufpr.br/" target="_blank"
+                        rel="noopener noreferrer">UFPR</a>. Soy apasionado por la
+                    <strong>ingeniería de software</strong>, los fundamentos de sistemas y la construcción de
+                    aplicaciones sólidas.
+                    <br><br>
+                    Más allá del código, soy un ávido lector de literatura clásica y un entusiasta de la música que
+                    aprecia todo tipo de géneros.
+                    <br><br>
+                    Actualmente trabajo como pasante de Desarrollo Full-Stack en <a href="https://telemetrix.com.br/"
+                        target="_blank" rel="noopener noreferrer">Telemetrix</a>.
+                </p>
+
+                <img src="../img/Profile.png" alt="Alejandro Nava" title="Foto de Alejandro Nava"
+                    class="about-me__img" width="300" height="400" loading="lazy">
+            </div>
+        </section>
+
+        <section class="main__section main__section--skills" id="skills">
+            <h2 class="main__title skills__title" data-reveal>Habilidades</h2>
+            <h3 class="skills__subtitle" data-reveal>Lenguajes de Programación y Tecnologías</h3>
+
+            <div class="skills__accordion" data-reveal>
+                <div class="accordion__item active">
+                    <button class="accordion__header" type="button" aria-expanded="true">
+                        <span class="accordion__title-group">
+                            <span class="accordion__title">Front-end</span>
+                            <span class="accordion__count">3</span>
+                        </span>
+                        <i class="fas fa-chevron-down accordion__chevron" aria-hidden="true"></i>
+                    </button>
+                    <div class="accordion__content">
+                        <div class="accordion__body">
+                            <div class="skills__technologies">
+                                <article class="technology hover">
+                                    <img class="technology__logo"
+                                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"
+                                        alt="Icono de HTML" width="32" height="32" loading="lazy">
+                                    <p class="technology__name">HTML</p>
+                                </article>
+                                <article class="technology hover">
+                                    <img class="technology__logo"
+                                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"
+                                        alt="Icono de CSS" width="32" height="32" loading="lazy">
+                                    <p class="technology__name">CSS</p>
+                                </article>
+                                <article class="technology hover">
+                                    <img class="technology__logo"
+                                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
+                                        alt="Icono de JavaScript" width="32" height="32" loading="lazy">
+                                    <p class="technology__name">JavaScript</p>
+                                </article>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion__item">
+                    <button class="accordion__header" type="button" aria-expanded="false">
+                        <span class="accordion__title-group">
+                            <span class="accordion__title">Back-end</span>
+                            <span class="accordion__count">5</span>
+                        </span>
+                        <i class="fas fa-chevron-down accordion__chevron" aria-hidden="true"></i>
+                    </button>
+                    <div class="accordion__content">
+                        <div class="accordion__body">
+                            <div class="skills__technologies">
+                                <article class="technology hover">
+                                    <img class="technology__logo"
+                                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg"
+                                        alt="Icono de C" width="32" height="32" loading="lazy">
+                                    <p class="technology__name">C</p>
+                                </article>
+                                <article class="technology hover">
+                                    <img class="technology__logo"
+                                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg"
+                                        alt="Icono de C#" width="32" height="32" loading="lazy">
+                                    <p class="technology__name">C#</p>
+                                </article>
+                                <article class="technology hover">
+                                    <img class="technology__logo"
+                                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg"
+                                        alt="Icono de Java" width="32" height="32" loading="lazy">
+                                    <p class="technology__name">Java</p>
+                                </article>
+                                <article class="technology hover">
+                                    <img class="technology__logo"
+                                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
+                                        alt="Icono de Python" width="32" height="32" loading="lazy">
+                                    <p class="technology__name">Python</p>
+                                </article>
+                                <article class="technology hover">
+                                    <img class="technology__logo"
+                                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg"
+                                        alt="Icono de SQL Server" width="32" height="32" loading="lazy">
+                                    <p class="technology__name">SQL Server</p>
+                                </article>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion__item">
+                    <button class="accordion__header" type="button" aria-expanded="false">
+                        <span class="accordion__title-group">
+                            <span class="accordion__title">DevOps</span>
+                            <span class="accordion__count">8</span>
+                        </span>
+                        <i class="fas fa-chevron-down accordion__chevron" aria-hidden="true"></i>
+                    </button>
+                    <div class="accordion__content">
+                        <div class="accordion__body">
+                            <div class="skills__technologies">
+                                <article class="technology hover">
+                                    <img class="technology__logo"
+                                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuredevops/azuredevops-original.svg"
+                                        alt="Icono de Azure DevOps" width="32" height="32" loading="lazy">
+                                    <p class="technology__name">Azure DevOps</p>
+                                </article>
+                                <article class="technology hover">
+                                    <img class="technology__logo"
+                                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg"
+                                        alt="Icono de Linux" width="32" height="32" loading="lazy">
+                                    <p class="technology__name">Linux</p>
+                                </article>
+                                <article class="technology hover">
+                                    <img class="technology__logo"
+                                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg"
+                                        alt="Icono de Bash" width="32" height="32" loading="lazy">
+                                    <p class="technology__name">Bash</p>
+                                </article>
+                                <article class="technology hover">
+                                    <img class="technology__logo"
+                                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"
+                                        alt="Icono de Git" width="32" height="32" loading="lazy">
+                                    <p class="technology__name">Git</p>
+                                </article>
+                                <article class="technology hover">
+                                    <img class="technology__logo"
+                                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"
+                                        alt="Icono de GitHub" width="32" height="32" loading="lazy">
+                                    <p class="technology__name">GitHub</p>
+                                </article>
+                                <article class="technology hover">
+                                    <img class="technology__logo"
+                                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/visualstudio/visualstudio-original.svg"
+                                        alt="Icono de Visual Studio" width="32" height="32" loading="lazy">
+                                    <p class="technology__name">Visual Studio</p>
+                                </article>
+                                <article class="technology hover">
+                                    <img class="technology__logo"
+                                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg"
+                                        alt="Icono de VS Code" width="32" height="32" loading="lazy">
+                                    <p class="technology__name">VS Code</p>
+                                </article>
+                                <article class="technology hover">
+                                    <img class="technology__logo"
+                                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/neovim/neovim-original.svg"
+                                        alt="Icono de Neovim" width="32" height="32" loading="lazy">
+                                    <p class="technology__name">Neovim</p>
+                                </article>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion__item">
+                    <button class="accordion__header" type="button" aria-expanded="false">
+                        <span class="accordion__title-group">
+                            <span class="accordion__title">AI Agents</span>
+                            <span class="accordion__count">2</span>
+                        </span>
+                        <i class="fas fa-chevron-down accordion__chevron" aria-hidden="true"></i>
+                    </button>
+                    <div class="accordion__content">
+                        <div class="accordion__body">
+                            <div class="skills__technologies">
+                                <article class="technology hover">
+                                    <img class="technology__logo"
+                                        src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/codex-color.svg"
+                                        alt="Icono de Codex" width="32" height="32" loading="lazy">
+                                    <p class="technology__name">Codex</p>
+                                </article>
+                                <article class="technology hover">
+                                    <img class="technology__logo"
+                                        src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/antigravity-color.svg"
+                                        alt="Icono de Antigravity" width="32" height="32" loading="lazy">
+                                    <p class="technology__name">Antigravity</p>
+                                </article>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skills__languages" data-reveal>
+                <h3 class="skills__subtitle">Idiomas</h3>
+                <ul class="languages__list">
+                    <li class="language-item">
+                        <div class="language-item__header">
+                            <span class="language-item__name">Español</span>
+                            <span class="language-item__level">Nativo</span>
+                        </div>
+                        <div class="language-item__track" aria-hidden="true">
+                            <span class="language-item__fill" style="--level: 100%"></span>
+                        </div>
+                    </li>
+                    <li class="language-item">
+                        <div class="language-item__header">
+                            <span class="language-item__name">Portugués</span>
+                            <span class="language-item__level">C2</span>
+                        </div>
+                        <div class="language-item__track" aria-hidden="true">
+                            <span class="language-item__fill" style="--level: 94%"></span>
+                        </div>
+                    </li>
+                    <li class="language-item">
+                        <div class="language-item__header">
+                            <span class="language-item__name">Inglés</span>
+                            <span class="language-item__level">C1</span>
+                        </div>
+                        <div class="language-item__track" aria-hidden="true">
+                            <span class="language-item__fill" style="--level: 82%"></span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="main__section main__section--professional" id="professional-experience">
+            <h2 class="main__title" data-reveal>Experiencia Profesional</h2>
+            <a href="https://telemetrix.com.br/" target="_blank" rel="noopener noreferrer"
+                class="card card--experience card--clickable" data-reveal>
+                <div class="card__header">
+                    <img class="card__logo card__logo--badge" src="../img/logos/telemetrix_logo.png"
+                        alt="Logo de Telemetrix Sistemas Inteligentes" width="209" height="30" loading="lazy">
+                    <div class="card__header-info">
+                        <h4 class="card__title">Telemetrix Sistemas Inteligentes</h4>
+                        <p class="card__role">Pasante de Desarrollo Full-Stack &middot; Curitiba, PR</p>
+                    </div>
+                </div>
+                <p class="card__duration duration">
+                    <time class="duration__start" datetime="2026-06">Jun 2026</time>
+                    &#8212;
+                    <time class="duration__end">Presente</time>
+                </p>
+                <p class="card__description">
+                    Trabajo en el desarrollo y evolución de aplicaciones web full-stack utilizando C#, ASP.NET y
+                    JavaScript. En el día a día, implemento nuevas funcionalidades, refactorizo interfaces con foco en
+                    usabilidad y rendimiento, y mantengo reglas de negocio en el back-end integradas a la gestión de
+                    consultas y datos en MySQL Server.
+                </p>
+            </a>
+        </section>
+
+        <section class="main__section main__section--projects" id="projects">
+            <h2 class="main__title projects__title" data-reveal>Proyectos</h2>
+            <div class="projects__grid" data-reveal>
+                <!-- TODO: Reemplazar href con la URL del repositorio de EMS en GitHub y reemplazar el placeholder con una imagen del proyecto -->
+                <a href="https://github.com/Alejandro-bcc" target="_blank" rel="noopener noreferrer"
+                    class="card card--project card--clickable">
+                    <div class="project-card__media">
+                        <div class="project-card__placeholder">
+                            <i class="fas fa-users-cog" aria-hidden="true"></i>
+                            <span>Vista previa próximamente</span>
+                        </div>
+                    </div>
+                    <div class="project-card__body">
+                        <h4 class="project-card__title">EMS - Employee Management System</h4>
+                        <p class="project-card__description">
+                            Aplicación desarrollada en Java para la gestión de registros de empleados, cargos y flujos
+                            organizacionales.
+                        </p>
+                        <ul class="project-card__tags" aria-label="Tecnologías del proyecto">
+                            <li class="project-card__tag">Java</li>
+                            <li class="project-card__tag">POO</li>
+                            <li class="project-card__tag">Backend</li>
+                        </ul>
+                    </div>
+                </a>
+
+                <!-- TODO: Reemplazar href con la URL del repositorio de Soviet Gun en GitHub y reemplazar el placeholder con una imagen del proyecto -->
+                <a href="https://github.com/Alejandro-bcc" target="_blank" rel="noopener noreferrer"
+                    class="card card--project card--clickable">
+                    <div class="project-card__media">
+                        <div class="project-card__placeholder">
+                            <i class="fas fa-gamepad" aria-hidden="true"></i>
+                            <span>Vista previa próximamente</span>
+                        </div>
+                    </div>
+                    <div class="project-card__body">
+                        <h4 class="project-card__title">Soviet Gun</h4>
+                        <p class="project-card__description">
+                            Juego de acción 2D desarrollado en C con la biblioteca Allegro, con game loop personalizado,
+                            físicas y renderizado de sprites.
+                        </p>
+                        <ul class="project-card__tags" aria-label="Tecnologías del proyecto">
+                            <li class="project-card__tag">C</li>
+                            <li class="project-card__tag">Allegro</li>
+                            <li class="project-card__tag">Juego 2D</li>
+                        </ul>
+                    </div>
+                </a>
+            </div>
+            <p class="projects__more" data-reveal>Más proyectos próximamente...</p>
+        </section>
+
+        <section class="main__section main__section--education" id="education">
+            <h2 class="main__title education__title" data-reveal>Educación</h2>
+            <a href="https://web.inf.ufpr.br/bcc/" target="_blank" rel="noopener noreferrer"
+                class="card card--education card--clickable" data-reveal>
+                <div class="card__header">
+                    <img class="card__logo" src="../img/logos/Ufpr_logo.png" alt="Logo de UFPR" width="105" height="60"
+                        loading="lazy">
+                    <div class="card__header-info">
+                        <h4 class="card__title">Licenciatura en Ciencias de la Computación</h4>
+                        <p class="card__role">Universidade Federal do Paraná &middot; Curitiba, PR</p>
+                    </div>
+                </div>
+                <p class="card__duration duration">
+                    <time class="duration__start" datetime="2024-03">Mar 2024</time>
+                    &#8212;
+                    <time class="duration__end" datetime="2028-06">Jun 2028</time>
+                </p>
+                <p class="card__description">
+                    Actualmente en mi 6º semestre, estoy construyendo una base rigurosa en algoritmos, estructuras de
+                    datos e ingeniería de software. Estoy profundamente comprometido con la aplicación de estos
+                    conceptos fundamentales para resolver problemas computacionales complejos. Mi enfoque académico está
+                    dirigido a dominar las arquitecturas de desarrollo de software para construir soluciones técnicas
+                    escalables.
+                </p>
+            </a>
+        </section>
+
+        <section class="main__section main__section--academic" id="academic-experience">
+            <h2 class="main__title" data-reveal>Experiencia Académica</h2>
+            <a href="https://petcomp.ufpr.br/" target="_blank" rel="noopener noreferrer"
+                class="card card--experience card--clickable" data-reveal>
+                <div class="card__header">
+                    <img class="card__logo" src="../img/logos/PET_Logo.png" alt="Logo de PET Computação UFPR"
+                        width="105" height="105" loading="lazy">
+                    <div class="card__header-info">
+                        <h4 class="card__title">PET Computação UFPR</h4>
+                        <p class="card__role">Universidade Federal do Paraná &middot; Curitiba, PR</p>
+                    </div>
+                </div>
+                <p class="card__duration duration">
+                    <time class="duration__start" datetime="2024-07">Jul 2024</time>
+                    &#8212;
+                    <time class="duration__end" datetime="2026-07">Jul 2026</time>
+                </p>
+                <p class="card__description">
+                    Participé activamente en actividades de Docencia, Investigación y Extensión para fomentar el
+                    crecimiento académico y comunitario. Mis contribuciones incluyeron servir como instructor de Python
+                    para promover la inclusión digital de inmigrantes en Brasil y liderar el equipo del proyecto REACT
+                    para crear Recursos Educativos Abiertos. También estuve involucrado en la organización y logística
+                    de grandes eventos académicos, perfeccionando mis habilidades en liderazgo y gestión ágil de
+                    proyectos.
+                </p>
+            </a>
+        </section>
+
+        <section class="main__section main__section--contact" id="contact">
+            <h2 class="main__title contact__title" data-reveal>Contacto</h2>
+            <div class="contact__intro" data-reveal>
+                <p class="contact__text">
+                    No dudes en ponerte en contacto por cualquiera de los canales abajo o descargar mi currículum.
+                </p>
+                <!-- TODO: Colocar el archivo PDF del CV en español en assets/CV-Alejandro-Nava-ES.pdf -->
+                <a href="../assets/CV-Alejandro-Nava-ES.pdf" download class="cv-button">
+                    <i class="fas fa-download" aria-hidden="true"></i>
+                    <span>Descargar CV</span>
+                </a>
+            </div>
+            <div class="contact__grid" data-reveal>
+                <a href="mailto:alejandronava0808@gmail.com" class="card card--contact card--clickable">
+                    <div class="contact-card__top">
+                        <span class="contact-card__icon" aria-hidden="true"><i class="fas fa-envelope"></i></span>
+                        <i class="fas fa-arrow-right contact-card__arrow" aria-hidden="true"></i>
+                    </div>
+                    <h4 class="contact-card__title">Email</h4>
+                    <p class="contact-card__value">alejandronava0808@gmail.com</p>
+                </a>
+                <a href="https://www.linkedin.com/in/alejandrodavidnava0808/" target="_blank" rel="noopener noreferrer"
+                    class="card card--contact card--clickable">
+                    <div class="contact-card__top">
+                        <span class="contact-card__icon" aria-hidden="true"><i class="fab fa-linkedin-in"></i></span>
+                        <i class="fas fa-arrow-right contact-card__arrow" aria-hidden="true"></i>
+                    </div>
+                    <h4 class="contact-card__title">LinkedIn</h4>
+                    <p class="contact-card__value">alejandrodavidnava0808</p>
+                </a>
+                <a href="https://github.com/Alejandro-bcc" target="_blank" rel="noopener noreferrer"
+                    class="card card--contact card--clickable">
+                    <div class="contact-card__top">
+                        <span class="contact-card__icon" aria-hidden="true"><i class="fab fa-github"></i></span>
+                        <i class="fas fa-arrow-right contact-card__arrow" aria-hidden="true"></i>
+                    </div>
+                    <h4 class="contact-card__title">GitHub</h4>
+                    <p class="contact-card__value">Alejandro-bcc</p>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Copyright &copy; 2026 Alejandro Nava</p>
+    </footer>
+    <script src="../js/script.js"></script>
+</body>
+
+</html>
